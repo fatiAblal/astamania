@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <title>Crea asta</title>
+        <link rel="icon" href="/images/icona_title.png" type="image/png">
+        <link rel="stylesheet" href="/css/stile_base.css">
+        <link rel="stylesheet" href="/css/stile_forms.css">
+        <script src="/client/navbar.js" defer></script>
+        <script src="/client/crea_asta.js" type="module" defer></script>
+    </head>
+
+    <body>
+        <header>
+            <h1>AstaMania</h1>
+            <nav>
+                <ul id="opzioni">
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Crea una nuova asta</h1>
+            
+            <form id="formCreaAsta">
+                <label for="titolo">Titolo:</label><br>
+                <input type="text" id="titolo" name="titolo" placeholder="Nome dell'oggetto" required><br><br>
+
+                <label for="descrizione">Descrizione dell'asta:</label><br>
+                <textarea id="descrizione" name="descrizione" rows="4" cols="40" placeholder="Descrizione dell'oggetto" required></textarea><br><br>
+
+                <label for="offertaIniziale">Offerta di partenza (€):</label><br>
+                <input type="number" id="offertaIniziale" name="offertaIniziale" min="1" required><br><br>
+
+                <label for="dataScadenza">Data di fine asta:</label><br>
+                <input type="date" id="dataScadenza" name="dataScadenza" required><br><br>
+
+                <button type="submit">Crea asta</button>
+            </form>
+
+            <div class="contenitoreMessaggi" style="display: none;"></div>
+        </main>
+    </body>
+</html>

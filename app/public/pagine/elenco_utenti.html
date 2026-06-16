@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <title>Elenco Utenti</title>
+        <link rel="icon" href="/images/icona_title.png" type="image/png">
+        <link rel="stylesheet" href="/css/stile_base.css">
+        <link rel="stylesheet" href="/css/stile_forms.css">
+        <script src="/client/navbar.js" defer></script>
+        <script src="/client/mostra_utenti.js" defer></script>
+    </head>
+    
+    <body>
+        <header>
+            <h1>AstaMania</h1>
+            <nav><ul id="opzioni"></ul></nav>
+        </header>
+
+        <main>
+            <h1>Elenco Utenti</h1>
+            <p>
+                In questa sezione potrai vedere tutti gli utenti registrati.<br>
+                Eventualmente, potrai anche filtrare gli utenti utilizzando la barra di ricerca che c'è qui sotto! 
+            </p>
+            <section id="contenitoreRicerca">
+                <input type="text" id="utenteCercato" placeholder="Cerca utenti per username..." required>
+                <button id="button">Cerca</button>
+            </section>
+            
+            <a href="#" id="tuttiUtenti">Mostra tutti gli utenti</a>
+            
+            <section id="contenitoreUtenti" style="display: none;"></section>
+        </main>
+    </body>
+</html>

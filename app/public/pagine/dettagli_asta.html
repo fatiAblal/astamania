@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <title>Dettagli Asta</title>
+        <link rel="icon" href="/images/icona_title.png" type="image/png">
+        <link rel="stylesheet" href="/css/stile_base.css">
+        <link rel="stylesheet" href="/css/stile_forms.css">
+        <script src="/client/navbar.js" defer></script>
+        <script src="/client/dettagli_asta.js" defer></script>
+        <script src="/client/nuova_offerta.js" type="module" defer></script>
+    </head>
+
+    <body>
+        <header>
+            <h1>AstaMania</h1>
+            <nav><ul id="opzioni"></ul></nav>
+        </header>
+
+        <main>
+            <h1>Dettagli dell’asta</h1>
+
+            <section>
+                <p><strong>Proprietario: </strong> <span id="username"></span></p>
+                <p><strong>Titolo: </strong> <span id="titolo"></span></p>
+                <p><strong>Descrizione:</strong> <span id="descrizione"></span></p>
+                <p><strong>Offerta iniziale (€):</strong> <span id="offertaIniziale"></span></p>
+                <p><strong>Offerta corrente (€):</strong> <span id="offertaCorrente"></span>  <a href="#" id="storicoLink">[Storico offerte]</a></p>
+                <p><strong>Data scadenza asta:</strong> <span id="dataScadenza"></span></p>
+                <p id="contenitoreVincitoreAttuale"><strong>Vincitore attuale:</strong> <span id="vincitoreAttuale"></span></p>
+                <p id="contenitoreVincitoreFinale"><strong>Vincitore finale:</strong> <span id="vincitoreFinale"></span></p>
+            </section>
+
+
+            <section id="sezioneNuovaOfferta" style="display: none;">
+                <h2>Inserisci la tua offerta (€):</h2>
+                
+                <form id="formNuovaOfferta">
+                    <input type="number" id="nuovaOfferta" min="1" step="1" required>
+                    <button type="submit">Invia offerta</button>
+                </form>
+
+                <div class="contenitoreMessaggi"></div>
+            </section>
+        </main>
+    </body>
+</html>

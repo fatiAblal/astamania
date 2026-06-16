@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <title>Login</title>
+        <link rel="icon" href="/images/icona_title.png" type="image/png">
+        <link rel="stylesheet" href="/css/stile_base.css">
+        <link rel="stylesheet" href="/css/stile_forms.css">
+        <script src="/client/navbar.js" defer></script>
+        <script src="/client/login.js" type="module" defer></script>
+    </head>
+
+    <body>
+        <header>
+            <h1>AstaMania</h1>
+            <nav><ul id="opzioni"></ul></nav>
+        </header>  
+              
+        <main style="max-width: 400px;">
+            <img src="/images/icona_utente.jpg" style="width: fit-content; box-shadow: none;">
+            <h1>Accedi al tuo profilo!</h1>
+            
+            <form id="formLogin">
+                <input type="text" id="username" placeholder="Inserisci username" required>
+                <input type="password" id="password" placeholder="Inserisci password" required>
+                <button type="submit" style="margin-top: 20px;">Accedi</button>
+            </form>
+
+            <div class="contenitoreMessaggi" style="display: none;"></div>
+        </main>
+    </body>
+</html>

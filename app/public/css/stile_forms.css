@@ -1,0 +1,43 @@
+label{
+    font-weight: bold;
+    display: block;
+}
+
+input[type="text"], input[type="password"], input[type="number"], input[type="date"], textarea{
+    width: 90%;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    font-size: 18px;
+    border: 3px solid rgb(155, 155, 248);
+    border-radius: 20px;
+}
+
+input[type="text"]:focus, input[type="password"]:focus, input[type="number"]:focus, input[type="date"]:focus, textarea:focus{
+    border-color: rgb(108, 108, 173);
+}
+
+button{
+    padding: 15px;
+    font-size: 18px;
+    background-color: rgb(155, 155, 248);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(108, 108, 173);
+}
+
+#contenitoreRicerca, #formNuovaOfferta{
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+}
+
+#contenitoreRicerca button, #formNuovaOfferta button{
+    padding: 10px 15px;
+    margin-bottom: 10px;
+}

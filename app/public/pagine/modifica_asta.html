@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <title>Modifica Asta</title>
+        <link rel="icon" href="/images/icona_title.png" type="image/png">
+        <link rel="stylesheet" href="/css/stile_base.css">
+        <link rel="stylesheet" href="/css/stile_forms.css">
+        <script src="/client/navbar.js" defer></script>
+        <script src="/client/modifica_asta.js" type="module" defer></script>
+    </head>
+
+    <body>
+        <header>
+            <h1>AstaMania</h1>
+            <nav><ul id="opzioni"></ul></nav>
+        </header>
+    
+        <main>
+            <h1>Modifica la tua Asta</h1>
+
+            <label for="titolo">Titolo:</label><br />
+            <input type="text" id="titolo" name="titolo" required /><br /><br />
+
+            <label for="descrizione">Descrizione:</label><br />
+            <textarea id="descrizione" name="descrizione" rows="5" cols="40" required></textarea><br /><br />
+
+            <p><strong>Offerta corrente (€):</strong> <span id="offertaCorrente"></span></p>
+            <p><strong>Data di scadenza dell'asta:</strong> <span id="dataScadenza"></span></p>
+
+            <button type="button" id="button">Salva modifiche</button>
+
+            <div class="contenitoreMessaggi" style="display: none;"></div>
+        </main>
+    </body>
+</html>
